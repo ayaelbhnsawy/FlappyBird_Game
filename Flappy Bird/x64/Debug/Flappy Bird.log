@@ -1,0 +1,8 @@
+﻿  Columns.cpp
+C:\Users\abumo\source\repos\Flappy Bird\Columns.cpp(28,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Flappy Bird.cpp
+C:\Users\abumo\source\repos\Flappy Bird\Columns.cpp(28,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file 'Flappy%20Bird.cpp')
+  
+  Generating Code...
+  Flappy Bird.vcxproj -> C:\Users\abumo\source\repos\Flappy Bird\x64\Debug\Flappy Bird.exe
